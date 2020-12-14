@@ -1,0 +1,4 @@
+Welcome to the **ElementalCraft** a magic mod based around the 4 elements: fire, water, earth and air.
+
+Here are a few useful pages:
+
